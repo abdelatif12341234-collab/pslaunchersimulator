@@ -1,0 +1,53 @@
+# Version control & CI metadata (prevents 25 MiB .git pack errors)
+.git
+.git/
+.git/**
+.github
+.github/
+.github/**
+.gitignore
+.gitattributes
+
+# Dependencies & tooling caches
+node_modules
+node_modules/
+node_modules/**
+.wrangler
+.wrangler/
+.wrangler/**
+.aistudio
+.aistudio/
+.aistudio/**
+.cache
+.cache/
+.vscode
+.idea
+
+# Server, package & config files (do not expose publicly)
+server.js
+package.json
+package-lock.json
+bun.lock
+bun.lockb
+yarn.lock
+pnpm-lock.yaml
+metadata.json
+tsconfig.json
+wrangler.toml
+wrangler.json
+wrangler.jsonc
+_redirects
+.assetsignore
+
+# Secrets & environment files
+.env
+.env.*
+
+# OS / docs / logs
+.DS_Store
+Thumbs.db
+*.md
+*.log
+*.tmp
+*.bak
+*.ts

@@ -13,9 +13,15 @@ const BLOCKED_FILES = new Set([
   '/server.js',
   '/package.json',
   '/package-lock.json',
+  '/bun.lock',
+  '/bun.lockb',
   '/metadata.json',
   '/_headers',
+  '/_redirects',
+  '/.assetsignore',
   '/wrangler.toml',
+  '/wrangler.json',
+  '/wrangler.jsonc',
 ]);
 
 app.use((req, res, next) => {
