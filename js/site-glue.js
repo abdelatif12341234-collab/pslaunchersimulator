@@ -7,7 +7,7 @@
     window.metroGate.open(from, kind, logos[kind], done);
   };
   window.cinema = { active: false, label: text => text, toggle() {} };
-  document.title = 'PS5 Launcher Simulator — PlayStation 5 UI Experience in Browser';
+  if (window.psSeo && typeof window.psSeo.syncHead === 'function') window.psSeo.syncHead();
   addEventListener('DOMContentLoaded', note); if (document.readyState !== 'loading') setTimeout(note, 0);
   function note() {
     const status = document.querySelector('.offer-locker .locker-status');

@@ -38,6 +38,15 @@ wrangler.json
 wrangler.jsonc
 _redirects
 .assetsignore
+seo
+seo/
+seo/**
+scripts
+scripts/
+scripts/**
+prerendered
+prerendered/
+prerendered/**
 
 # Secrets & environment files
 .env

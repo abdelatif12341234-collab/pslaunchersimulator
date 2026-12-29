@@ -39,7 +39,7 @@
     if(matchMedia('(pointer:coarse)').matches&&Math.min(screen.width,screen.height)<=820)return JSON.parse(JSON.stringify(all).replace(/\/background\.webp(\.webp)?"/g,'/background-m.webp"'))
     return all
   }
-  const ready=Promise.all([fetch('browser-defaults.json?v=l202-28').then(r=>r.json()),window.cinema.active?window.cinema.catalogue:collection()]).then(([d,g])=>{
+  const ready=Promise.all([fetch('/browser-defaults.json?v=l202-28').then(r=>r.json()),window.cinema.active?window.cinema.catalogue:collection()]).then(([d,g])=>{
     defaults=Object.assign(d,{padLayouts:{},notesSeen:'2.0.2'});let stored={};try{stored=JSON.parse(localStorage.getItem(storageKey)||'{}');}catch{}
     // Upgrade the former default once, without resetting other preferences.
     // A later explicit choice of 12 remains available after this migration.
@@ -205,7 +205,7 @@
   }
   window.api=Object.freeze(api);
   window.browserCapabilities=Object.freeze({native:false,blockedSetting:key=>nativeKeys.has(key),unsupported:()=>unavailable('interface')});
-  window.appUrl=url=>typeof url==='string'&&url.startsWith('app://art/')?url.replace('app://art/','assets/library/'):url;
+  window.appUrl=url=>typeof url==='string'&&url.startsWith('app://art/')?url.replace('app://art/','/assets/library/'):url;
   window.appFallbackUrl=()=>null;
   // Legacy call sites lacking a catch still show the original notification UI.
   // All other rejected promises remain visible for diagnosis.
