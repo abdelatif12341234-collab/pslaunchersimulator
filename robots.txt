@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ps5launcher.live/sitemap.xml
+Sitemap: https://pssimulator.live/sitemap.xml

@@ -1,0 +1,2817 @@
+{
+  "siteOrigin": "https://pssimulator.live",
+  "siteName": "PS Simulator",
+  "lastmod": "2026-12-29",
+  "home": {
+    "path": "/",
+    "canonical": "https://pssimulator.live/",
+    "title": "PS Simulator — PS Launcher Simulator for PS5, PS4, PS3 & Xbox",
+    "description": "Explore PS Simulator, an interactive PS Launcher Simulator for your browser. Preview PS5, PS4, PS3 & PS1 themes, Xbox controller support, and 25 game hubs.",
+    "ogType": "website",
+    "image": "https://pssimulator.live/media/ps5theme/ps5-preview.png",
+    "imageAlt": "PS Simulator — PlayStation 5 launcher and console UI experience",
+    "h1": "PS Simulator — PS Launcher Simulator",
+    "robots": "index, follow, max-image-preview:large",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://pssimulator.live/#organization",
+          "name": "PS Simulator",
+          "url": "https://pssimulator.live/",
+          "logo": "https://pssimulator.live/favicon.png"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://pssimulator.live/#website",
+          "name": "PS Simulator",
+          "alternateName": [
+            "PS Launcher Simulator",
+            "PS5 Launcher Simulator"
+          ],
+          "url": "https://pssimulator.live/",
+          "publisher": {
+            "@id": "https://pssimulator.live/#organization"
+          },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://pssimulator.live/ps5?q={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "@id": "https://pssimulator.live/#webapp",
+          "name": "PS Simulator — PS Launcher Simulator",
+          "url": "https://pssimulator.live/",
+          "applicationCategory": "EntertainmentApplication",
+          "operatingSystem": "All",
+          "browserRequirements": "Requires JavaScript. Works in modern desktop and mobile browsers.",
+          "image": "https://pssimulator.live/media/ps5theme/ps5-preview.png",
+          "description": "Independent browser-based PS Launcher Simulator featuring PS5, PS4, PS3, PS2, and PS1 visual themes, Xbox and DualSense controller navigation, and 25 PS5 game detail pages with Remote Play streaming setup guides.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        }
+      ]
+    }
+  },
+  "consoles": [
+    {
+      "key": "ps5",
+      "path": "/ps5",
+      "shortLabel": "PS5",
+      "name": "PlayStation 5",
+      "appearance": "ps5",
+      "badge": "PS5 Hub",
+      "h1": "PS5 Simulator & Game Launcher",
+      "title": "PS5 Simulator & Game Launcher — PlayStation 5 UI | PS Simulator",
+      "description": "Explore the PS5 simulator dashboard with 25 featured titles, animated hero art, DualSense & Xbox controller support, and instant browser navigation.",
+      "intro": "Browse the complete PlayStation 5 catalog inside PS Simulator. Each game card opens a dedicated detail page with controls overview, high-resolution artwork, related PS5 titles, and direct launcher access.",
+      "image": "/media/ps5theme/ps5-preview.png",
+      "imageAlt": "PlayStation 5 launcher theme preview inside PS Simulator",
+      "features": [
+        {
+          "label": "Catalog Titles",
+          "value": "25 PS5 Games"
+        },
+        {
+          "label": "Controls",
+          "value": "DualSense, Xbox & Keyboard"
+        },
+        {
+          "label": "Theme Mode",
+          "value": "Built-in PS5 UI"
+        },
+        {
+          "label": "Audio",
+          "value": "Authentic PS5 UI SFX & Ambient"
+        }
+      ],
+      "highlights": [
+        "Animated full-bleed hero backgrounds with adaptive scrims for every featured title.",
+        "Full keyboard, mouse, touch, DualSense, and Xbox gamepad navigation across the home row.",
+        "Dedicated game detail pages with setup guides for streaming from your own PS5 console."
+      ],
+      "notice": "PS Simulator is an independent browser launcher UI. Games do not execute inside the browser; launch actions open the interactive preview or setup steps for streaming from your own console.",
+      "gameCount": 25,
+      "meta": {
+        "path": "/ps5",
+        "canonical": "https://pssimulator.live/ps5",
+        "title": "PS5 Simulator & Game Launcher — PlayStation 5 UI | PS Simulator",
+        "description": "Explore the PS5 simulator dashboard with 25 featured titles, animated hero art, DualSense & Xbox controller support, and instant browser navigation.",
+        "ogType": "website",
+        "image": "https://pssimulator.live/media/ps5theme/ps5-preview.png",
+        "imageAlt": "PlayStation 5 launcher theme preview inside PS Simulator",
+        "h1": "PS5 Simulator & Game Launcher",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5 Simulator",
+            "url": "https://pssimulator.live/ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "CollectionPage",
+              "@id": "https://pssimulator.live/ps5#webpage",
+              "name": "PS5 Simulator & Game Launcher",
+              "url": "https://pssimulator.live/ps5",
+              "description": "Explore the PS5 simulator dashboard with 25 featured titles, animated hero art, DualSense & Xbox controller support, and instant browser navigation.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              },
+              "primaryImageOfPage": {
+                "@type": "ImageObject",
+                "url": "https://pssimulator.live/media/ps5theme/ps5-preview.png"
+              },
+              "about": {
+                "@type": "Thing",
+                "name": "PlayStation 5"
+              },
+              "numberOfItems": 25
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5 Simulator",
+                  "item": "https://pssimulator.live/ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "ps4",
+      "path": "/ps4",
+      "shortLabel": "PS4",
+      "name": "PlayStation 4",
+      "appearance": "ps4",
+      "badge": "PS4 Theme",
+      "h1": "PS4 Simulator & Classic Blue Launcher Theme",
+      "title": "PS4 Simulator & Launcher UI Theme — Browser Hub | PS Simulator",
+      "description": "Switch PS Simulator to the classic PlayStation 4 launcher theme. Explore PS4 UI previews, controller navigation tips, and browse compatible titles.",
+      "intro": "Experience the iconic PlayStation 4 interface style directly inside PS Simulator. Activate the built-in PS4 appearance theme to restyle the home dashboard with classic PS4 accents, icons, and ambient presentation.",
+      "image": "/media/ps5theme/ps4-preview.png",
+      "imageAlt": "PlayStation 4 launcher theme preview inside PS Simulator",
+      "icon": "/assets/ps4-logo.png",
+      "features": [
+        {
+          "label": "Theme Style",
+          "value": "Built-in PS4 Appearance"
+        },
+        {
+          "label": "Controls",
+          "value": "DualShock, DualSense, Xbox & Keys"
+        },
+        {
+          "label": "Header & Banner",
+          "value": "Classic PS4 Visual Pack"
+        },
+        {
+          "label": "Catalog",
+          "value": "Shared Cross-Gen Highlights"
+        }
+      ],
+      "highlights": [
+        "One-click switch to the built-in PlayStation 4 appearance preset inside the launcher settings.",
+        "Retains full game library browsing, favorites, custom artwork, and smooth sound effects.",
+        "Ideal for revisiting PS4-era dashboard styling alongside modern PS5 catalog titles."
+      ],
+      "notice": "All catalog entries below are currently sourced from the PS5 catalog snapshot and can be browsed while the PS4 launcher theme is active. No separate PS4-only game ROMs are hosted here.",
+      "gameCount": 0,
+      "meta": {
+        "path": "/ps4",
+        "canonical": "https://pssimulator.live/ps4",
+        "title": "PS4 Simulator & Launcher UI Theme — Browser Hub | PS Simulator",
+        "description": "Switch PS Simulator to the classic PlayStation 4 launcher theme. Explore PS4 UI previews, controller navigation tips, and browse compatible titles.",
+        "ogType": "website",
+        "image": "https://pssimulator.live/media/ps5theme/ps4-preview.png",
+        "imageAlt": "PlayStation 4 launcher theme preview inside PS Simulator",
+        "h1": "PS4 Simulator & Classic Blue Launcher Theme",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS4 Simulator",
+            "url": "https://pssimulator.live/ps4"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "CollectionPage",
+              "@id": "https://pssimulator.live/ps4#webpage",
+              "name": "PS4 Simulator & Classic Blue Launcher Theme",
+              "url": "https://pssimulator.live/ps4",
+              "description": "Switch PS Simulator to the classic PlayStation 4 launcher theme. Explore PS4 UI previews, controller navigation tips, and browse compatible titles.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              },
+              "primaryImageOfPage": {
+                "@type": "ImageObject",
+                "url": "https://pssimulator.live/media/ps5theme/ps4-preview.png"
+              },
+              "about": {
+                "@type": "Thing",
+                "name": "PlayStation 4"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/ps4#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS4 Simulator",
+                  "item": "https://pssimulator.live/ps4"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "ps3",
+      "path": "/ps3",
+      "shortLabel": "PS3",
+      "name": "PlayStation 3",
+      "appearance": "ps3",
+      "badge": "PS3 Theme",
+      "h1": "PS3 Simulator & Retro Launcher Theme",
+      "title": "PS3 Simulator & XMB-Inspired Launcher Theme | PS Simulator",
+      "description": "Try the PlayStation 3 theme inside PS Simulator. Preview PS3 visual assets, apply the retro appearance preset, and navigate with any controller.",
+      "intro": "Bring back the PlayStation 3 era look with our built-in PS3 visual theme pack. Preview the header and bottom artwork, switch the launcher appearance in one click, and browse games with keyboard or gamepad.",
+      "image": "/media/ps5theme/ps3-preview.png",
+      "imageAlt": "PlayStation 3 launcher theme preview inside PS Simulator",
+      "icon": "/assets/ps3-icon.png",
+      "features": [
+        {
+          "label": "Theme Style",
+          "value": "Built-in PS3 Appearance"
+        },
+        {
+          "label": "Controls",
+          "value": "Gamepad, Keyboard & Touch"
+        },
+        {
+          "label": "Visual Assets",
+          "value": "PS3 Header, Top & Bottom Pack"
+        },
+        {
+          "label": "Switcher",
+          "value": "Live Appearance Toggle"
+        }
+      ],
+      "highlights": [
+        "Built-in PS3 visual skin packaged directly with the launcher theme selector.",
+        "Works seamlessly across desktop, landscape mobile, and portrait mobile layouts.",
+        "Pair the retro visual pack with ambient UI audio and controller vibration feedback."
+      ],
+      "notice": "The PS3 hub showcases the built-in PS3 theme pack and cross-links to the live catalog snapshot. PS3 games are not emulated inside the browser.",
+      "gameCount": 0,
+      "meta": {
+        "path": "/ps3",
+        "canonical": "https://pssimulator.live/ps3",
+        "title": "PS3 Simulator & XMB-Inspired Launcher Theme | PS Simulator",
+        "description": "Try the PlayStation 3 theme inside PS Simulator. Preview PS3 visual assets, apply the retro appearance preset, and navigate with any controller.",
+        "ogType": "website",
+        "image": "https://pssimulator.live/media/ps5theme/ps3-preview.png",
+        "imageAlt": "PlayStation 3 launcher theme preview inside PS Simulator",
+        "h1": "PS3 Simulator & Retro Launcher Theme",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS3 Simulator",
+            "url": "https://pssimulator.live/ps3"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "CollectionPage",
+              "@id": "https://pssimulator.live/ps3#webpage",
+              "name": "PS3 Simulator & Retro Launcher Theme",
+              "url": "https://pssimulator.live/ps3",
+              "description": "Try the PlayStation 3 theme inside PS Simulator. Preview PS3 visual assets, apply the retro appearance preset, and navigate with any controller.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              },
+              "primaryImageOfPage": {
+                "@type": "ImageObject",
+                "url": "https://pssimulator.live/media/ps5theme/ps3-preview.png"
+              },
+              "about": {
+                "@type": "Thing",
+                "name": "PlayStation 3"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/ps3#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS3 Simulator",
+                  "item": "https://pssimulator.live/ps3"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "xbox",
+      "path": "/xbox",
+      "shortLabel": "Xbox",
+      "name": "Xbox Controller Support",
+      "appearance": "ps5",
+      "badge": "Xbox Guide",
+      "h1": "Xbox Controller & Launcher Guide for PS Simulator",
+      "title": "Xbox Controller Support & Launcher Simulator Guide | PS Simulator",
+      "description": "Use an Xbox controller with PS Simulator. Learn button mappings, auto-prompt detection, haptic rumble support, and explore the game launcher hub.",
+      "intro": "PS Simulator works natively with Xbox controllers through the browser Gamepad API. Plug in over USB or pair via Bluetooth to navigate the console dashboard, inspect game pages, and trigger haptic feedback.",
+      "image": "/assets/controllers/xbox.png",
+      "imageAlt": "Xbox wireless controller supported in PS Simulator",
+      "features": [
+        {
+          "label": "Gamepad API",
+          "value": "Native USB & Bluetooth"
+        },
+        {
+          "label": "Button Prompts",
+          "value": "Auto-Detect Xbox / PS Icons"
+        },
+        {
+          "label": "Rumble",
+          "value": "Dual-Rumble Haptic Support"
+        },
+        {
+          "label": "Navigation",
+          "value": "D-Pad, Stick, A/B Confirm & Back"
+        }
+      ],
+      "highlights": [
+        "Automatic button prompt detection switches neatly between PlayStation and Xbox glyphs.",
+        "Full D-pad and left analog stick support across carousels, dialogs, and hub routes.",
+        "Dual-rumble vibration feedback via compatible Xbox controllers when supported by your browser."
+      ],
+      "controls": [
+        {
+          "key": "D-Pad / Left Stick",
+          "action": "Move between game tiles and hub cards"
+        },
+        {
+          "key": "A Button",
+          "action": "Confirm selection / Open game detail or launch"
+        },
+        {
+          "key": "B Button",
+          "action": "Go back / Close dialogs and overlays"
+        },
+        {
+          "key": "Arrow Keys / Enter / Esc",
+          "action": "Full keyboard fallback matching controller layout"
+        }
+      ],
+      "notice": "This Xbox hub covers real Xbox controller support and browser gamepad integration inside PS Simulator. It does not emulate Xbox consoles or run Xbox games in the browser.",
+      "gameCount": 0,
+      "meta": {
+        "path": "/xbox",
+        "canonical": "https://pssimulator.live/xbox",
+        "title": "Xbox Controller Support & Launcher Simulator Guide | PS Simulator",
+        "description": "Use an Xbox controller with PS Simulator. Learn button mappings, auto-prompt detection, haptic rumble support, and explore the game launcher hub.",
+        "ogType": "website",
+        "image": "https://pssimulator.live/assets/controllers/xbox.png",
+        "imageAlt": "Xbox wireless controller supported in PS Simulator",
+        "h1": "Xbox Controller & Launcher Guide for PS Simulator",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "Xbox Simulator",
+            "url": "https://pssimulator.live/xbox"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "CollectionPage",
+              "@id": "https://pssimulator.live/xbox#webpage",
+              "name": "Xbox Controller & Launcher Guide for PS Simulator",
+              "url": "https://pssimulator.live/xbox",
+              "description": "Use an Xbox controller with PS Simulator. Learn button mappings, auto-prompt detection, haptic rumble support, and explore the game launcher hub.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              },
+              "primaryImageOfPage": {
+                "@type": "ImageObject",
+                "url": "https://pssimulator.live/assets/controllers/xbox.png"
+              },
+              "about": {
+                "@type": "Thing",
+                "name": "Xbox Controller Support"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/xbox#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Xbox Simulator",
+                  "item": "https://pssimulator.live/xbox"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "launchers",
+      "path": "/launchers",
+      "shortLabel": "Launchers",
+      "name": "All Launchers & Themes",
+      "appearance": "ps5",
+      "badge": "Themes",
+      "h1": "PS Launcher Simulator — All Console Themes (PS1–PS5)",
+      "title": "PS Launcher Simulator — PS5, PS4, PS3, PS2 & PS1 Themes",
+      "description": "Compare every console launcher theme built into PS Simulator—PS5, PS4, PS3, PS2, and PS1. Switch themes in one click and navigate with any gamepad.",
+      "intro": "PS Simulator includes five built-in PlayStation generation appearance presets—from the original PS1 and PS2 eras to PS3, PS4, and PS5. Preview each style below and apply any theme directly to the live launcher.",
+      "image": "/media/ps5theme/ps5-preview.png",
+      "imageAlt": "PS Launcher Simulator theme gallery comparing PS1 through PS5",
+      "features": [
+        {
+          "label": "Included Themes",
+          "value": "PS1, PS2, PS3, PS4, PS5"
+        },
+        {
+          "label": "Live Switching",
+          "value": "Persisted in Local Storage"
+        },
+        {
+          "label": "Controllers",
+          "value": "DualSense & Xbox Ready"
+        },
+        {
+          "label": "Zero Install",
+          "value": "Runs in Modern Browsers"
+        }
+      ],
+      "highlights": [
+        "Instant switching between all five bundled PlayStation generation visual packs.",
+        "Preferences save automatically in your browser so your chosen theme returns next visit.",
+        "Combine any console launcher skin with your favorite ambient sound and UI scale settings."
+      ],
+      "notice": "Every theme listed on this page is bundled inside the app using real assets from /media/ps5theme/.",
+      "gameCount": 0,
+      "meta": {
+        "path": "/launchers",
+        "canonical": "https://pssimulator.live/launchers",
+        "title": "PS Launcher Simulator — PS5, PS4, PS3, PS2 & PS1 Themes",
+        "description": "Compare every console launcher theme built into PS Simulator—PS5, PS4, PS3, PS2, and PS1. Switch themes in one click and navigate with any gamepad.",
+        "ogType": "website",
+        "image": "https://pssimulator.live/media/ps5theme/ps5-preview.png",
+        "imageAlt": "PS Launcher Simulator theme gallery comparing PS1 through PS5",
+        "h1": "PS Launcher Simulator — All Console Themes (PS1–PS5)",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "Launchers",
+            "url": "https://pssimulator.live/launchers"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "CollectionPage",
+              "@id": "https://pssimulator.live/launchers#webpage",
+              "name": "PS Launcher Simulator — All Console Themes (PS1–PS5)",
+              "url": "https://pssimulator.live/launchers",
+              "description": "Compare every console launcher theme built into PS Simulator—PS5, PS4, PS3, PS2, and PS1. Switch themes in one click and navigate with any gamepad.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              },
+              "primaryImageOfPage": {
+                "@type": "ImageObject",
+                "url": "https://pssimulator.live/media/ps5theme/ps5-preview.png"
+              },
+              "about": {
+                "@type": "Thing",
+                "name": "All Launchers & Themes"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/launchers#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Launchers",
+                  "item": "https://pssimulator.live/launchers"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "themes": [
+    {
+      "id": "ps5",
+      "label": "PlayStation 5",
+      "shortLabel": "PS5",
+      "route": "/ps5",
+      "preview": "/media/ps5theme/ps5-preview.png",
+      "previewAlt": "PlayStation 5 theme preview in PS Simulator",
+      "summary": "Modern translucent glass dashboard with animated hero backdrops and clean icon rows."
+    },
+    {
+      "id": "ps4",
+      "label": "PlayStation 4",
+      "shortLabel": "PS4",
+      "route": "/ps4",
+      "preview": "/media/ps5theme/ps4-preview.png",
+      "previewAlt": "PlayStation 4 theme preview in PS Simulator",
+      "summary": "Classic PlayStation 4 blue header and banner accents with bold console typography."
+    },
+    {
+      "id": "ps3",
+      "label": "PlayStation 3",
+      "shortLabel": "PS3",
+      "route": "/ps3",
+      "preview": "/media/ps5theme/ps3-preview.png",
+      "previewAlt": "PlayStation 3 theme preview in PS Simulator",
+      "summary": "Sleek PS3-inspired dark chrome atmosphere echoing the seventh-generation era."
+    },
+    {
+      "id": "ps2",
+      "label": "PlayStation 2",
+      "shortLabel": "PS2",
+      "route": "/launchers",
+      "preview": "/media/ps5theme/ps2-preview.png",
+      "previewAlt": "PlayStation 2 theme preview in PS Simulator",
+      "summary": "Deep midnight blue visual treatment inspired by the classic PlayStation 2 menu."
+    },
+    {
+      "id": "ps1",
+      "label": "PlayStation",
+      "shortLabel": "PS1",
+      "route": "/launchers",
+      "preview": "/media/ps5theme/ps1-preview.png",
+      "previewAlt": "Original PlayStation 1 theme preview in PS Simulator",
+      "summary": "Retro slate-gray styling paying tribute to the original PlayStation anniversary look."
+    }
+  ],
+  "games": [
+    {
+      "id": "browser-grand-theft-auto-vi",
+      "slug": "grand-theft-auto-vi-ps5",
+      "name": "Grand Theft Auto VI",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": true,
+      "rank": 0,
+      "cover": "/assets/ps5/grand-theft-auto-vi/cover.webp",
+      "card": "/assets/ps5/grand-theft-auto-vi/card.webp",
+      "hero": "/assets/ps5/grand-theft-auto-vi/background.webp",
+      "logo": "/assets/ps5/grand-theft-auto-vi/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/grand-theft-auto-vi-ps5",
+        "slug": "grand-theft-auto-vi-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/grand-theft-auto-vi-ps5",
+        "title": "Grand Theft Auto VI — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview Grand Theft Auto VI on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming setup.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/grand-theft-auto-vi/background.webp",
+        "imageAlt": "Grand Theft Auto VI hero artwork on PS5 inside PS Simulator",
+        "h1": "Grand Theft Auto VI — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "Grand Theft Auto VI",
+            "url": "https://pssimulator.live/game/grand-theft-auto-vi-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/grand-theft-auto-vi-ps5#game",
+              "name": "Grand Theft Auto VI",
+              "url": "https://pssimulator.live/game/grand-theft-auto-vi-ps5",
+              "image": "https://pssimulator.live/assets/ps5/grand-theft-auto-vi/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "Grand Theft Auto VI on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/grand-theft-auto-vi-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Grand Theft Auto VI",
+                  "item": "https://pssimulator.live/game/grand-theft-auto-vi-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-ufc-6",
+      "slug": "ea-sports-ufc-6-ultimate-edition-ps5",
+      "name": "EA SPORTS UFC 6 Ultimate Edition",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": true,
+      "rank": 1,
+      "cover": "/assets/ps5/ufc-6/cover.webp",
+      "card": "/assets/ps5/ufc-6/card.webp",
+      "hero": "/assets/ps5/ufc-6/background.webp",
+      "logo": null,
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/ea-sports-ufc-6-ultimate-edition-ps5",
+        "slug": "ea-sports-ufc-6-ultimate-edition-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/ea-sports-ufc-6-ultimate-edition-ps5",
+        "title": "EA SPORTS UFC 6 Ultimate Edition — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview EA SPORTS UFC 6 Ultimate Edition on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/ufc-6/background.webp",
+        "imageAlt": "EA SPORTS UFC 6 Ultimate Edition hero artwork on PS5 inside PS Simulator",
+        "h1": "EA SPORTS UFC 6 Ultimate Edition — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "EA SPORTS UFC 6 Ultimate Edition",
+            "url": "https://pssimulator.live/game/ea-sports-ufc-6-ultimate-edition-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/ea-sports-ufc-6-ultimate-edition-ps5#game",
+              "name": "EA SPORTS UFC 6 Ultimate Edition",
+              "url": "https://pssimulator.live/game/ea-sports-ufc-6-ultimate-edition-ps5",
+              "image": "https://pssimulator.live/assets/ps5/ufc-6/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "EA SPORTS UFC 6 Ultimate Edition on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/ea-sports-ufc-6-ultimate-edition-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "EA SPORTS UFC 6 Ultimate Edition",
+                  "item": "https://pssimulator.live/game/ea-sports-ufc-6-ultimate-edition-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-marvels-spider-man-2",
+      "slug": "marvels-spider-man-2-ps5",
+      "name": "Marvel's Spider-Man 2",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": true,
+      "rank": 2,
+      "cover": "/assets/ps5/marvels-spider-man-2/cover.webp",
+      "card": "/assets/ps5/marvels-spider-man-2/card.webp",
+      "hero": "/assets/ps5/marvels-spider-man-2/background.webp",
+      "logo": "/assets/ps5/marvels-spider-man-2/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/marvels-spider-man-2-ps5",
+        "slug": "marvels-spider-man-2-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/marvels-spider-man-2-ps5",
+        "title": "Marvel's Spider-Man 2 — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview Marvel's Spider-Man 2 on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming setup.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/marvels-spider-man-2/background.webp",
+        "imageAlt": "Marvel's Spider-Man 2 hero artwork on PS5 inside PS Simulator",
+        "h1": "Marvel's Spider-Man 2 — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "Marvel's Spider-Man 2",
+            "url": "https://pssimulator.live/game/marvels-spider-man-2-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/marvels-spider-man-2-ps5#game",
+              "name": "Marvel's Spider-Man 2",
+              "url": "https://pssimulator.live/game/marvels-spider-man-2-ps5",
+              "image": "https://pssimulator.live/assets/ps5/marvels-spider-man-2/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "Marvel's Spider-Man 2 on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/marvels-spider-man-2-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Marvel's Spider-Man 2",
+                  "item": "https://pssimulator.live/game/marvels-spider-man-2-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-the-last-of-us-part-ii-remastered",
+      "slug": "the-last-of-us-part-ii-remastered-ps5",
+      "name": "The Last of Us Part II Remastered",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": true,
+      "rank": 3,
+      "cover": "/assets/ps5/the-last-of-us-part-ii-remastered/cover.webp",
+      "card": "/assets/ps5/the-last-of-us-part-ii-remastered/card.webp",
+      "hero": "/assets/ps5/the-last-of-us-part-ii-remastered/background.webp",
+      "logo": null,
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/the-last-of-us-part-ii-remastered-ps5",
+        "slug": "the-last-of-us-part-ii-remastered-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/the-last-of-us-part-ii-remastered-ps5",
+        "title": "The Last of Us Part II Remastered — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview The Last of Us Part II Remastered on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/the-last-of-us-part-ii-remastered/background.webp",
+        "imageAlt": "The Last of Us Part II Remastered hero artwork on PS5 inside PS Simulator",
+        "h1": "The Last of Us Part II Remastered — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "The Last of Us Part II Remastered",
+            "url": "https://pssimulator.live/game/the-last-of-us-part-ii-remastered-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/the-last-of-us-part-ii-remastered-ps5#game",
+              "name": "The Last of Us Part II Remastered",
+              "url": "https://pssimulator.live/game/the-last-of-us-part-ii-remastered-ps5",
+              "image": "https://pssimulator.live/assets/ps5/the-last-of-us-part-ii-remastered/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "The Last of Us Part II Remastered on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/the-last-of-us-part-ii-remastered-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "The Last of Us Part II Remastered",
+                  "item": "https://pssimulator.live/game/the-last-of-us-part-ii-remastered-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-god-of-war-ragnarok",
+      "slug": "god-of-war-ragnarok-ps5",
+      "name": "God of War Ragnarök",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": true,
+      "rank": 4,
+      "cover": "/assets/ps5/god-of-war-ragnarok/cover.webp",
+      "card": "/assets/ps5/god-of-war-ragnarok/card.webp",
+      "hero": "/assets/ps5/god-of-war-ragnarok/background.webp",
+      "logo": "/assets/ps5/god-of-war-ragnarok/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/god-of-war-ragnarok-ps5",
+        "slug": "god-of-war-ragnarok-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/god-of-war-ragnarok-ps5",
+        "title": "God of War Ragnarök — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview God of War Ragnarök on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming setup.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/god-of-war-ragnarok/background.webp",
+        "imageAlt": "God of War Ragnarök hero artwork on PS5 inside PS Simulator",
+        "h1": "God of War Ragnarök — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "God of War Ragnarök",
+            "url": "https://pssimulator.live/game/god-of-war-ragnarok-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/god-of-war-ragnarok-ps5#game",
+              "name": "God of War Ragnarök",
+              "url": "https://pssimulator.live/game/god-of-war-ragnarok-ps5",
+              "image": "https://pssimulator.live/assets/ps5/god-of-war-ragnarok/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "God of War Ragnarök on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/god-of-war-ragnarok-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "God of War Ragnarök",
+                  "item": "https://pssimulator.live/game/god-of-war-ragnarok-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-astro-bot",
+      "slug": "astro-bot-ps5",
+      "name": "Astro Bot",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 5,
+      "cover": "/assets/ps5/astro-bot/cover.webp",
+      "card": "/assets/ps5/astro-bot/card.webp",
+      "hero": "/assets/ps5/astro-bot/background.webp",
+      "logo": null,
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/astro-bot-ps5",
+        "slug": "astro-bot-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/astro-bot-ps5",
+        "title": "Astro Bot — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview Astro Bot on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming setup.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/astro-bot/background.webp",
+        "imageAlt": "Astro Bot hero artwork on PS5 inside PS Simulator",
+        "h1": "Astro Bot — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "Astro Bot",
+            "url": "https://pssimulator.live/game/astro-bot-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/astro-bot-ps5#game",
+              "name": "Astro Bot",
+              "url": "https://pssimulator.live/game/astro-bot-ps5",
+              "image": "https://pssimulator.live/assets/ps5/astro-bot/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "Astro Bot on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/astro-bot-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Astro Bot",
+                  "item": "https://pssimulator.live/game/astro-bot-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-red-dead-redemption-2",
+      "slug": "red-dead-redemption-2-ps5",
+      "name": "Red Dead Redemption 2",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 6,
+      "cover": "/assets/ps5/red-dead-redemption-2/cover.webp",
+      "card": "/assets/ps5/red-dead-redemption-2/card.webp",
+      "hero": "/assets/ps5/red-dead-redemption-2/background.webp",
+      "logo": "/assets/ps5/red-dead-redemption-2/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/red-dead-redemption-2-ps5",
+        "slug": "red-dead-redemption-2-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/red-dead-redemption-2-ps5",
+        "title": "Red Dead Redemption 2 — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview Red Dead Redemption 2 on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming setup.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/red-dead-redemption-2/background.webp",
+        "imageAlt": "Red Dead Redemption 2 hero artwork on PS5 inside PS Simulator",
+        "h1": "Red Dead Redemption 2 — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "Red Dead Redemption 2",
+            "url": "https://pssimulator.live/game/red-dead-redemption-2-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/red-dead-redemption-2-ps5#game",
+              "name": "Red Dead Redemption 2",
+              "url": "https://pssimulator.live/game/red-dead-redemption-2-ps5",
+              "image": "https://pssimulator.live/assets/ps5/red-dead-redemption-2/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "Red Dead Redemption 2 on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/red-dead-redemption-2-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Red Dead Redemption 2",
+                  "item": "https://pssimulator.live/game/red-dead-redemption-2-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-black-myth-wukong",
+      "slug": "black-myth-wukong-ps5",
+      "name": "Black Myth: Wukong",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 7,
+      "cover": "/assets/ps5/black-myth-wukong/cover.webp",
+      "card": "/assets/ps5/black-myth-wukong/card.webp",
+      "hero": "/assets/ps5/black-myth-wukong/background.webp",
+      "logo": "/assets/ps5/black-myth-wukong/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/black-myth-wukong-ps5",
+        "slug": "black-myth-wukong-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/black-myth-wukong-ps5",
+        "title": "Black Myth: Wukong — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview Black Myth: Wukong on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming setup.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/black-myth-wukong/background.webp",
+        "imageAlt": "Black Myth: Wukong hero artwork on PS5 inside PS Simulator",
+        "h1": "Black Myth: Wukong — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "Black Myth: Wukong",
+            "url": "https://pssimulator.live/game/black-myth-wukong-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/black-myth-wukong-ps5#game",
+              "name": "Black Myth: Wukong",
+              "url": "https://pssimulator.live/game/black-myth-wukong-ps5",
+              "image": "https://pssimulator.live/assets/ps5/black-myth-wukong/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "Black Myth: Wukong on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/black-myth-wukong-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Black Myth: Wukong",
+                  "item": "https://pssimulator.live/game/black-myth-wukong-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-ea-sports-fc-27",
+      "slug": "ea-sports-fc-27-ps5",
+      "name": "EA SPORTS FC 27",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 8,
+      "cover": "/assets/ps5/ea-sports-fc-27/cover.webp",
+      "card": "/assets/ps5/ea-sports-fc-27/card.webp",
+      "hero": "/assets/ps5/ea-sports-fc-27/background.webp",
+      "logo": "/assets/ps5/ea-sports-fc-27/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/ea-sports-fc-27-ps5",
+        "slug": "ea-sports-fc-27-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/ea-sports-fc-27-ps5",
+        "title": "EA SPORTS FC 27 — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview EA SPORTS FC 27 on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming setup.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/ea-sports-fc-27/background.webp",
+        "imageAlt": "EA SPORTS FC 27 hero artwork on PS5 inside PS Simulator",
+        "h1": "EA SPORTS FC 27 — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "EA SPORTS FC 27",
+            "url": "https://pssimulator.live/game/ea-sports-fc-27-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/ea-sports-fc-27-ps5#game",
+              "name": "EA SPORTS FC 27",
+              "url": "https://pssimulator.live/game/ea-sports-fc-27-ps5",
+              "image": "https://pssimulator.live/assets/ps5/ea-sports-fc-27/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "EA SPORTS FC 27 on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/ea-sports-fc-27-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "EA SPORTS FC 27",
+                  "item": "https://pssimulator.live/game/ea-sports-fc-27-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dragon-ball-sparking-zero",
+      "slug": "dragon-ball-sparking-zero-ps5",
+      "name": "DRAGON BALL: Sparking! ZERO",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 9,
+      "cover": "/assets/ps5/dragon-ball-sparking-zero/cover.webp",
+      "card": "/assets/ps5/dragon-ball-sparking-zero/card.webp",
+      "hero": "/assets/ps5/dragon-ball-sparking-zero/background.webp",
+      "logo": "/assets/ps5/dragon-ball-sparking-zero/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/dragon-ball-sparking-zero-ps5",
+        "slug": "dragon-ball-sparking-zero-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/dragon-ball-sparking-zero-ps5",
+        "title": "DRAGON BALL: Sparking! ZERO — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview DRAGON BALL: Sparking! ZERO on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/dragon-ball-sparking-zero/background.webp",
+        "imageAlt": "DRAGON BALL: Sparking! ZERO hero artwork on PS5 inside PS Simulator",
+        "h1": "DRAGON BALL: Sparking! ZERO — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "DRAGON BALL: Sparking! ZERO",
+            "url": "https://pssimulator.live/game/dragon-ball-sparking-zero-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/dragon-ball-sparking-zero-ps5#game",
+              "name": "DRAGON BALL: Sparking! ZERO",
+              "url": "https://pssimulator.live/game/dragon-ball-sparking-zero-ps5",
+              "image": "https://pssimulator.live/assets/ps5/dragon-ball-sparking-zero/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "DRAGON BALL: Sparking! ZERO on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/dragon-ball-sparking-zero-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "DRAGON BALL: Sparking! ZERO",
+                  "item": "https://pssimulator.live/game/dragon-ball-sparking-zero-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-grand-theft-auto-v",
+      "slug": "grand-theft-auto-v-ps5",
+      "name": "Grand Theft Auto V",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 10,
+      "cover": "/assets/ps5/grand-theft-auto-v/cover.webp",
+      "card": "/assets/ps5/grand-theft-auto-v/card.webp",
+      "hero": "/assets/ps5/grand-theft-auto-v/background.webp",
+      "logo": "/assets/ps5/grand-theft-auto-v/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/grand-theft-auto-v-ps5",
+        "slug": "grand-theft-auto-v-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/grand-theft-auto-v-ps5",
+        "title": "Grand Theft Auto V — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview Grand Theft Auto V on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming setup.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/grand-theft-auto-v/background.webp",
+        "imageAlt": "Grand Theft Auto V hero artwork on PS5 inside PS Simulator",
+        "h1": "Grand Theft Auto V — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "Grand Theft Auto V",
+            "url": "https://pssimulator.live/game/grand-theft-auto-v-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/grand-theft-auto-v-ps5#game",
+              "name": "Grand Theft Auto V",
+              "url": "https://pssimulator.live/game/grand-theft-auto-v-ps5",
+              "image": "https://pssimulator.live/assets/ps5/grand-theft-auto-v/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "Grand Theft Auto V on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/grand-theft-auto-v-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Grand Theft Auto V",
+                  "item": "https://pssimulator.live/game/grand-theft-auto-v-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-call-of-duty",
+      "slug": "call-of-duty-ps5",
+      "name": "Call of Duty",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 11,
+      "cover": "/assets/ps5/call-of-duty/cover.webp",
+      "card": "/assets/ps5/call-of-duty/card.webp",
+      "hero": "/assets/ps5/call-of-duty/background.webp",
+      "logo": "/assets/ps5/call-of-duty/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/call-of-duty-ps5",
+        "slug": "call-of-duty-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/call-of-duty-ps5",
+        "title": "Call of Duty — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview Call of Duty on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming setup.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/call-of-duty/background.webp",
+        "imageAlt": "Call of Duty hero artwork on PS5 inside PS Simulator",
+        "h1": "Call of Duty — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "Call of Duty",
+            "url": "https://pssimulator.live/game/call-of-duty-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/call-of-duty-ps5#game",
+              "name": "Call of Duty",
+              "url": "https://pssimulator.live/game/call-of-duty-ps5",
+              "image": "https://pssimulator.live/assets/ps5/call-of-duty/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "Call of Duty on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/call-of-duty-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Call of Duty",
+                  "item": "https://pssimulator.live/game/call-of-duty-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-elden-ring",
+      "slug": "elden-ring-ps5",
+      "name": "Elden Ring",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 12,
+      "cover": "/assets/ps5/elden-ring/cover.webp",
+      "card": "/assets/ps5/elden-ring/card.webp",
+      "hero": "/assets/ps5/elden-ring/background.webp",
+      "logo": "/assets/ps5/elden-ring/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/elden-ring-ps5",
+        "slug": "elden-ring-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/elden-ring-ps5",
+        "title": "Elden Ring — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview Elden Ring on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming setup.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/elden-ring/background.webp",
+        "imageAlt": "Elden Ring hero artwork on PS5 inside PS Simulator",
+        "h1": "Elden Ring — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "Elden Ring",
+            "url": "https://pssimulator.live/game/elden-ring-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/elden-ring-ps5#game",
+              "name": "Elden Ring",
+              "url": "https://pssimulator.live/game/elden-ring-ps5",
+              "image": "https://pssimulator.live/assets/ps5/elden-ring/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "Elden Ring on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/elden-ring-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Elden Ring",
+                  "item": "https://pssimulator.live/game/elden-ring-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-cyberpunk-2077",
+      "slug": "cyberpunk-2077-ps5",
+      "name": "Cyberpunk 2077",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 13,
+      "cover": "/assets/ps5/cyberpunk-2077/cover.webp",
+      "card": "/assets/ps5/cyberpunk-2077/card.webp",
+      "hero": "/assets/ps5/cyberpunk-2077/background.webp",
+      "logo": "/assets/ps5/cyberpunk-2077/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/cyberpunk-2077-ps5",
+        "slug": "cyberpunk-2077-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/cyberpunk-2077-ps5",
+        "title": "Cyberpunk 2077 — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview Cyberpunk 2077 on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming setup.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/cyberpunk-2077/background.webp",
+        "imageAlt": "Cyberpunk 2077 hero artwork on PS5 inside PS Simulator",
+        "h1": "Cyberpunk 2077 — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "Cyberpunk 2077",
+            "url": "https://pssimulator.live/game/cyberpunk-2077-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/cyberpunk-2077-ps5#game",
+              "name": "Cyberpunk 2077",
+              "url": "https://pssimulator.live/game/cyberpunk-2077-ps5",
+              "image": "https://pssimulator.live/assets/ps5/cyberpunk-2077/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "Cyberpunk 2077 on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/cyberpunk-2077-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Cyberpunk 2077",
+                  "item": "https://pssimulator.live/game/cyberpunk-2077-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-hogwarts-legacy",
+      "slug": "hogwarts-legacy-ps5",
+      "name": "Hogwarts Legacy",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 14,
+      "cover": "/assets/ps5/hogwarts-legacy/cover.webp",
+      "card": "/assets/ps5/hogwarts-legacy/card.webp",
+      "hero": "/assets/ps5/hogwarts-legacy/background.webp",
+      "logo": "/assets/ps5/hogwarts-legacy/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/hogwarts-legacy-ps5",
+        "slug": "hogwarts-legacy-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/hogwarts-legacy-ps5",
+        "title": "Hogwarts Legacy — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview Hogwarts Legacy on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming setup.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/hogwarts-legacy/background.webp",
+        "imageAlt": "Hogwarts Legacy hero artwork on PS5 inside PS Simulator",
+        "h1": "Hogwarts Legacy — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "Hogwarts Legacy",
+            "url": "https://pssimulator.live/game/hogwarts-legacy-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/hogwarts-legacy-ps5#game",
+              "name": "Hogwarts Legacy",
+              "url": "https://pssimulator.live/game/hogwarts-legacy-ps5",
+              "image": "https://pssimulator.live/assets/ps5/hogwarts-legacy/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "Hogwarts Legacy on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/hogwarts-legacy-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Hogwarts Legacy",
+                  "item": "https://pssimulator.live/game/hogwarts-legacy-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-marvels-spider-man-miles-morales",
+      "slug": "marvels-spider-man-miles-morales-ps5",
+      "name": "Marvel’s Spider-Man: Miles Morales",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 15,
+      "cover": "/assets/ps5/marvels-spider-man-miles-morales/cover.webp",
+      "card": "/assets/ps5/marvels-spider-man-miles-morales/card.webp",
+      "hero": "/assets/ps5/marvels-spider-man-miles-morales/background.webp",
+      "logo": "/assets/ps5/marvels-spider-man-miles-morales/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/marvels-spider-man-miles-morales-ps5",
+        "slug": "marvels-spider-man-miles-morales-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/marvels-spider-man-miles-morales-ps5",
+        "title": "Marvel’s Spider-Man: Miles Morales — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview Marvel’s Spider-Man: Miles Morales on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/marvels-spider-man-miles-morales/background.webp",
+        "imageAlt": "Marvel’s Spider-Man: Miles Morales hero artwork on PS5 inside PS Simulator",
+        "h1": "Marvel’s Spider-Man: Miles Morales — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "Marvel’s Spider-Man: Miles Morales",
+            "url": "https://pssimulator.live/game/marvels-spider-man-miles-morales-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/marvels-spider-man-miles-morales-ps5#game",
+              "name": "Marvel’s Spider-Man: Miles Morales",
+              "url": "https://pssimulator.live/game/marvels-spider-man-miles-morales-ps5",
+              "image": "https://pssimulator.live/assets/ps5/marvels-spider-man-miles-morales/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "Marvel’s Spider-Man: Miles Morales on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/marvels-spider-man-miles-morales-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Marvel’s Spider-Man: Miles Morales",
+                  "item": "https://pssimulator.live/game/marvels-spider-man-miles-morales-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-ghost-of-tsushima",
+      "slug": "ghost-of-tsushima-ps5",
+      "name": "Ghost of Tsushima",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 16,
+      "cover": "/assets/ps5/ghost-of-tsushima/cover.webp",
+      "card": "/assets/ps5/ghost-of-tsushima/card.webp",
+      "hero": "/assets/ps5/ghost-of-tsushima/background.webp",
+      "logo": "/assets/ps5/ghost-of-tsushima/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/ghost-of-tsushima-ps5",
+        "slug": "ghost-of-tsushima-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/ghost-of-tsushima-ps5",
+        "title": "Ghost of Tsushima — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview Ghost of Tsushima on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming setup.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/ghost-of-tsushima/background.webp",
+        "imageAlt": "Ghost of Tsushima hero artwork on PS5 inside PS Simulator",
+        "h1": "Ghost of Tsushima — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "Ghost of Tsushima",
+            "url": "https://pssimulator.live/game/ghost-of-tsushima-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/ghost-of-tsushima-ps5#game",
+              "name": "Ghost of Tsushima",
+              "url": "https://pssimulator.live/game/ghost-of-tsushima-ps5",
+              "image": "https://pssimulator.live/assets/ps5/ghost-of-tsushima/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "Ghost of Tsushima on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/ghost-of-tsushima-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Ghost of Tsushima",
+                  "item": "https://pssimulator.live/game/ghost-of-tsushima-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-resident-evil-4",
+      "slug": "resident-evil-4-ps5",
+      "name": "Resident Evil 4",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 17,
+      "cover": "/assets/ps5/resident-evil-4/cover.webp",
+      "card": "/assets/ps5/resident-evil-4/card.webp",
+      "hero": "/assets/ps5/resident-evil-4/background.webp",
+      "logo": "/assets/ps5/resident-evil-4/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/resident-evil-4-ps5",
+        "slug": "resident-evil-4-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/resident-evil-4-ps5",
+        "title": "Resident Evil 4 — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview Resident Evil 4 on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming setup.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/resident-evil-4/background.webp",
+        "imageAlt": "Resident Evil 4 hero artwork on PS5 inside PS Simulator",
+        "h1": "Resident Evil 4 — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "Resident Evil 4",
+            "url": "https://pssimulator.live/game/resident-evil-4-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/resident-evil-4-ps5#game",
+              "name": "Resident Evil 4",
+              "url": "https://pssimulator.live/game/resident-evil-4-ps5",
+              "image": "https://pssimulator.live/assets/ps5/resident-evil-4/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "Resident Evil 4 on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/resident-evil-4-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Resident Evil 4",
+                  "item": "https://pssimulator.live/game/resident-evil-4-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-horizon-forbidden-west",
+      "slug": "horizon-forbidden-west-ps5",
+      "name": "Horizon Forbidden West",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 18,
+      "cover": "/assets/ps5/horizon-forbidden-west/cover.webp",
+      "card": "/assets/ps5/horizon-forbidden-west/card.webp",
+      "hero": "/assets/ps5/horizon-forbidden-west/background.webp",
+      "logo": "/assets/ps5/horizon-forbidden-west/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/horizon-forbidden-west-ps5",
+        "slug": "horizon-forbidden-west-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/horizon-forbidden-west-ps5",
+        "title": "Horizon Forbidden West — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview Horizon Forbidden West on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming setup.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/horizon-forbidden-west/background.webp",
+        "imageAlt": "Horizon Forbidden West hero artwork on PS5 inside PS Simulator",
+        "h1": "Horizon Forbidden West — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "Horizon Forbidden West",
+            "url": "https://pssimulator.live/game/horizon-forbidden-west-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/horizon-forbidden-west-ps5#game",
+              "name": "Horizon Forbidden West",
+              "url": "https://pssimulator.live/game/horizon-forbidden-west-ps5",
+              "image": "https://pssimulator.live/assets/ps5/horizon-forbidden-west/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "Horizon Forbidden West on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/horizon-forbidden-west-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Horizon Forbidden West",
+                  "item": "https://pssimulator.live/game/horizon-forbidden-west-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-mortal-kombat-1",
+      "slug": "mortal-kombat-1-ps5",
+      "name": "Mortal Kombat 1",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 19,
+      "cover": "/assets/ps5/mortal-kombat-1/cover.webp",
+      "card": "/assets/ps5/mortal-kombat-1/card.webp",
+      "hero": "/assets/ps5/mortal-kombat-1/background.webp",
+      "logo": "/assets/ps5/mortal-kombat-1/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/mortal-kombat-1-ps5",
+        "slug": "mortal-kombat-1-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/mortal-kombat-1-ps5",
+        "title": "Mortal Kombat 1 — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview Mortal Kombat 1 on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming setup.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/mortal-kombat-1/background.webp",
+        "imageAlt": "Mortal Kombat 1 hero artwork on PS5 inside PS Simulator",
+        "h1": "Mortal Kombat 1 — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "Mortal Kombat 1",
+            "url": "https://pssimulator.live/game/mortal-kombat-1-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/mortal-kombat-1-ps5#game",
+              "name": "Mortal Kombat 1",
+              "url": "https://pssimulator.live/game/mortal-kombat-1-ps5",
+              "image": "https://pssimulator.live/assets/ps5/mortal-kombat-1/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "Mortal Kombat 1 on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/mortal-kombat-1-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Mortal Kombat 1",
+                  "item": "https://pssimulator.live/game/mortal-kombat-1-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-tekken-8",
+      "slug": "tekken-8-ps5",
+      "name": "TEKKEN 8",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 20,
+      "cover": "/assets/ps5/tekken-8/cover.webp",
+      "card": "/assets/ps5/tekken-8/card.webp",
+      "hero": "/assets/ps5/tekken-8/background.webp",
+      "logo": "/assets/ps5/tekken-8/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/tekken-8-ps5",
+        "slug": "tekken-8-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/tekken-8-ps5",
+        "title": "TEKKEN 8 — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview TEKKEN 8 on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming setup.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/tekken-8/background.webp",
+        "imageAlt": "TEKKEN 8 hero artwork on PS5 inside PS Simulator",
+        "h1": "TEKKEN 8 — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "TEKKEN 8",
+            "url": "https://pssimulator.live/game/tekken-8-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/tekken-8-ps5#game",
+              "name": "TEKKEN 8",
+              "url": "https://pssimulator.live/game/tekken-8-ps5",
+              "image": "https://pssimulator.live/assets/ps5/tekken-8/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "TEKKEN 8 on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/tekken-8-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "TEKKEN 8",
+                  "item": "https://pssimulator.live/game/tekken-8-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-assassins-creed-shadows",
+      "slug": "assassins-creed-shadows-ps5",
+      "name": "Assassin’s Creed Shadows",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 21,
+      "cover": "/assets/ps5/assassins-creed-shadows/cover.webp",
+      "card": "/assets/ps5/assassins-creed-shadows/card.webp",
+      "hero": "/assets/ps5/assassins-creed-shadows/background.webp",
+      "logo": "/assets/ps5/assassins-creed-shadows/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/assassins-creed-shadows-ps5",
+        "slug": "assassins-creed-shadows-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/assassins-creed-shadows-ps5",
+        "title": "Assassin’s Creed Shadows — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview Assassin’s Creed Shadows on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/assassins-creed-shadows/background.webp",
+        "imageAlt": "Assassin’s Creed Shadows hero artwork on PS5 inside PS Simulator",
+        "h1": "Assassin’s Creed Shadows — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "Assassin’s Creed Shadows",
+            "url": "https://pssimulator.live/game/assassins-creed-shadows-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/assassins-creed-shadows-ps5#game",
+              "name": "Assassin’s Creed Shadows",
+              "url": "https://pssimulator.live/game/assassins-creed-shadows-ps5",
+              "image": "https://pssimulator.live/assets/ps5/assassins-creed-shadows/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "Assassin’s Creed Shadows on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/assassins-creed-shadows-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Assassin’s Creed Shadows",
+                  "item": "https://pssimulator.live/game/assassins-creed-shadows-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-clair-obscur-expedition-33",
+      "slug": "clair-obscur-expedition-33-ps5",
+      "name": "Clair Obscur: Expedition 33",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 22,
+      "cover": "/assets/ps5/clair-obscur-expedition-33/cover.webp",
+      "card": "/assets/ps5/clair-obscur-expedition-33/card.webp",
+      "hero": "/assets/ps5/clair-obscur-expedition-33/background.webp",
+      "logo": "/assets/ps5/clair-obscur-expedition-33/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/clair-obscur-expedition-33-ps5",
+        "slug": "clair-obscur-expedition-33-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/clair-obscur-expedition-33-ps5",
+        "title": "Clair Obscur: Expedition 33 — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview Clair Obscur: Expedition 33 on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/clair-obscur-expedition-33/background.webp",
+        "imageAlt": "Clair Obscur: Expedition 33 hero artwork on PS5 inside PS Simulator",
+        "h1": "Clair Obscur: Expedition 33 — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "Clair Obscur: Expedition 33",
+            "url": "https://pssimulator.live/game/clair-obscur-expedition-33-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/clair-obscur-expedition-33-ps5#game",
+              "name": "Clair Obscur: Expedition 33",
+              "url": "https://pssimulator.live/game/clair-obscur-expedition-33-ps5",
+              "image": "https://pssimulator.live/assets/ps5/clair-obscur-expedition-33/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "Clair Obscur: Expedition 33 on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/clair-obscur-expedition-33-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Clair Obscur: Expedition 33",
+                  "item": "https://pssimulator.live/game/clair-obscur-expedition-33-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-forza-horizon-5",
+      "slug": "forza-horizon-5-ps5",
+      "name": "Forza Horizon 5",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 23,
+      "cover": "/assets/ps5/forza-horizon-5/cover.webp",
+      "card": "/assets/ps5/forza-horizon-5/card.webp",
+      "hero": "/assets/ps5/forza-horizon-5/background.webp",
+      "logo": "/assets/ps5/forza-horizon-5/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/forza-horizon-5-ps5",
+        "slug": "forza-horizon-5-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/forza-horizon-5-ps5",
+        "title": "Forza Horizon 5 — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview Forza Horizon 5 on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming setup.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/forza-horizon-5/background.webp",
+        "imageAlt": "Forza Horizon 5 hero artwork on PS5 inside PS Simulator",
+        "h1": "Forza Horizon 5 — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "Forza Horizon 5",
+            "url": "https://pssimulator.live/game/forza-horizon-5-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/forza-horizon-5-ps5#game",
+              "name": "Forza Horizon 5",
+              "url": "https://pssimulator.live/game/forza-horizon-5-ps5",
+              "image": "https://pssimulator.live/assets/ps5/forza-horizon-5/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "Forza Horizon 5 on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/forza-horizon-5-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Forza Horizon 5",
+                  "item": "https://pssimulator.live/game/forza-horizon-5-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "browser-stellar-blade",
+      "slug": "stellar-blade-ps5",
+      "name": "Stellar Blade",
+      "platform": "ps5",
+      "platformLabel": "PS5",
+      "favorite": false,
+      "rank": 24,
+      "cover": "/assets/ps5/stellar-blade/cover.webp",
+      "card": "/assets/ps5/stellar-blade/card.webp",
+      "hero": "/assets/ps5/stellar-blade/background.webp",
+      "logo": "/assets/ps5/stellar-blade/logo.webp",
+      "sourceDescription": "One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+      "guideOnly": true,
+      "meta": {
+        "path": "/game/stellar-blade-ps5",
+        "slug": "stellar-blade-ps5",
+        "consolePath": "/ps5",
+        "platform": "ps5",
+        "platformLabel": "PS5",
+        "canonical": "https://pssimulator.live/game/stellar-blade-ps5",
+        "title": "Stellar Blade — PS5 Simulator & Guide | PS Simulator",
+        "description": "Preview Stellar Blade on PS5 in PS Simulator. Full controller & keyboard navigation, high-res artwork, related PS5 titles, and console streaming setup.",
+        "ogType": "article",
+        "image": "https://pssimulator.live/assets/ps5/stellar-blade/background.webp",
+        "imageAlt": "Stellar Blade hero artwork on PS5 inside PS Simulator",
+        "h1": "Stellar Blade — PS5 Simulator & Guide",
+        "robots": "index, follow, max-image-preview:large",
+        "breadcrumbs": [
+          {
+            "name": "Home",
+            "url": "https://pssimulator.live/"
+          },
+          {
+            "name": "PS5",
+            "url": "https://pssimulator.live/ps5"
+          },
+          {
+            "name": "Stellar Blade",
+            "url": "https://pssimulator.live/game/stellar-blade-ps5"
+          }
+        ],
+        "jsonLd": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "VideoGame",
+              "@id": "https://pssimulator.live/game/stellar-blade-ps5#game",
+              "name": "Stellar Blade",
+              "url": "https://pssimulator.live/game/stellar-blade-ps5",
+              "image": "https://pssimulator.live/assets/ps5/stellar-blade/cover.webp",
+              "gamePlatform": "PlayStation 5",
+              "applicationCategory": "Game",
+              "operatingSystem": "Web browser (launcher UI preview & Remote Play guide)",
+              "description": "Stellar Blade on PS5 in PS Simulator. One or two sponsored offers unlock a guide for streaming this game from your own PS5.",
+              "isPartOf": {
+                "@id": "https://pssimulator.live/#website"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://pssimulator.live/game/stellar-blade-ps5#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://pssimulator.live/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PS5",
+                  "item": "https://pssimulator.live/ps5"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Stellar Blade",
+                  "item": "https://pssimulator.live/game/stellar-blade-ps5"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
