@@ -3,4 +3,5 @@
 /ps3/       /ps3       301
 /xbox/      /xbox      301
 /launchers/ /launchers 301
+/game/*/    /game/:splat 301
 

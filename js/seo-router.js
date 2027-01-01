@@ -1,8 +1,8 @@
 (() => {
   'use strict';
 
-  const SITE_ORIGIN = 'https://pssimulator.live';
-  const SITE_NAME = 'PS Simulator';
+  const SITE_ORIGIN = 'https://pslaunchersimulator.live';
+  const SITE_NAME = 'PS Launcher Simulator';
   let routesData = null;
   let consoleByPath = new Map();
   let gameBySlug = new Map();
@@ -64,7 +64,12 @@
   function applyMeta(meta) {
     if (!meta) return;
     document.title = meta.title;
-    setCanonical(meta.canonical);
+    if (meta.isNotFound) {
+      const existingCanonical = document.head.querySelector('link[rel="canonical"]');
+      if (existingCanonical) existingCanonical.remove();
+    } else if (meta.canonical) {
+      setCanonical(meta.canonical);
+    }
     setMetaTag('name', 'robots', meta.robots || 'index, follow, max-image-preview:large');
     setMetaTag('name', 'description', meta.description);
     setMetaTag('property', 'og:type', meta.ogType || 'website');
@@ -104,11 +109,12 @@
       kind: 'notfound',
       path: clean,
       meta: {
-        title: 'Page Not Found | PS Simulator',
+        title: 'Page Not Found | PS Launcher Simulator',
         canonical: `${SITE_ORIGIN}${clean}`,
+        isNotFound: true,
         robots: 'noindex, follow',
         description:
-          'The requested page could not be found. Browse PS5, PS4, PS3, Xbox, and launcher theme hubs on PS Simulator.',
+          'The requested page could not be found. Browse PS5, PS4, PS3, Xbox, and launcher theme hubs on PS Launcher Simulator.',
         ogType: 'website',
         image: `${SITE_ORIGIN}/media/ps5theme/ps5-preview.png`,
         imageAlt: 'PS Simulator',
@@ -371,7 +377,12 @@
   }
 
   function renderGamePage(game) {
-    const related = routesData.games.filter(g => g.slug !== game.slug).slice(0, 6);
+    const total = routesData.games.length;
+    const idx = Math.max(0, routesData.games.findIndex(g => g.slug === game.slug));
+    const related = [];
+    for (let step = 1; step < total && related.length < 6; step += 1) {
+      related.push(routesData.games[(idx + step) % total]);
+    }
     const consoleHub = consoleByPath.get(`/${game.platform}`) || routesData.consoles[0];
     const consolePath = consoleHub ? consoleHub.path : '/ps5';
 

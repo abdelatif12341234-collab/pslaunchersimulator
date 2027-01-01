@@ -1,7 +1,7 @@
-export const SITE_ORIGIN = 'https://pssimulator.live';
-export const SITE_NAME = 'PS Simulator';
+export const SITE_ORIGIN = 'https://pslaunchersimulator.live';
+export const SITE_NAME = 'PS Launcher Simulator';
 export const DEFAULT_OG_IMAGE = `${SITE_ORIGIN}/media/ps5theme/ps5-preview.png`;
-export const DEFAULT_OG_IMAGE_ALT = 'PS Simulator — PlayStation 5 launcher and console UI experience';
+export const DEFAULT_OG_IMAGE_ALT = 'PS Launcher Simulator — PlayStation 5 launcher and console UI experience';
 
 export function escapeHtml(str) {
   return String(str ?? '')
@@ -59,7 +59,7 @@ export const CONSOLE_HUBS = [
     appearance: 'ps5',
     badge: 'PS5 Hub',
     h1: 'PS5 Simulator & Game Launcher',
-    title: 'PS5 Simulator & Game Launcher — PlayStation 5 UI | PS Simulator',
+    title: 'PS5 Simulator & Game Launcher | PS Simulator',
     description:
       'Explore the PS5 simulator dashboard with 25 featured titles, animated hero art, DualSense & Xbox controller support, and instant browser navigation.',
     intro:
@@ -88,7 +88,7 @@ export const CONSOLE_HUBS = [
     appearance: 'ps4',
     badge: 'PS4 Theme',
     h1: 'PS4 Simulator & Classic Blue Launcher Theme',
-    title: 'PS4 Simulator & Launcher UI Theme — Browser Hub | PS Simulator',
+    title: 'PS4 Simulator & Classic Theme | PS Simulator',
     description:
       'Switch PS Simulator to the classic PlayStation 4 launcher theme. Explore PS4 UI previews, controller navigation tips, and browse compatible titles.',
     intro:
@@ -118,7 +118,7 @@ export const CONSOLE_HUBS = [
     appearance: 'ps3',
     badge: 'PS3 Theme',
     h1: 'PS3 Simulator & Retro Launcher Theme',
-    title: 'PS3 Simulator & XMB-Inspired Launcher Theme | PS Simulator',
+    title: 'PS3 Simulator & Retro Theme | PS Simulator',
     description:
       'Try the PlayStation 3 theme inside PS Simulator. Preview PS3 visual assets, apply the retro appearance preset, and navigate with any controller.',
     intro:
@@ -148,7 +148,7 @@ export const CONSOLE_HUBS = [
     appearance: 'ps5',
     badge: 'Xbox Guide',
     h1: 'Xbox Controller & Launcher Guide for PS Simulator',
-    title: 'Xbox Controller Support & Launcher Simulator Guide | PS Simulator',
+    title: 'Xbox Controller Support Guide | PS Simulator',
     description:
       'Use an Xbox controller with PS Simulator. Learn button mappings, auto-prompt detection, haptic rumble support, and explore the game launcher hub.',
     intro:
@@ -183,7 +183,7 @@ export const CONSOLE_HUBS = [
     appearance: 'ps5',
     badge: 'Themes',
     h1: 'PS Launcher Simulator — All Console Themes (PS1–PS5)',
-    title: 'PS Launcher Simulator — PS5, PS4, PS3, PS2 & PS1 Themes',
+    title: 'PS1–PS5 Launcher Themes | PS Launcher Simulator',
     description:
       'Compare every console launcher theme built into PS Simulator—PS5, PS4, PS3, PS2, and PS1. Switch themes in one click and navigate with any gamepad.',
     intro:
@@ -258,13 +258,13 @@ export function buildHomeMeta() {
   return {
     path: '/',
     canonical: `${SITE_ORIGIN}/`,
-    title: 'PS Simulator — PS Launcher Simulator for PS5, PS4, PS3 & Xbox',
+    title: 'PS Launcher Simulator — PS5, PS4, PS3 & Xbox UI',
     description:
-      'Explore PS Simulator, an interactive PS Launcher Simulator for your browser. Preview PS5, PS4, PS3 & PS1 themes, Xbox controller support, and 25 game hubs.',
+      'Explore PS Launcher Simulator in your browser. Preview PS5, PS4, PS3, PS2 & PS1 themes, Xbox and DualSense controls, and 25 game hubs.',
     ogType: 'website',
     image: DEFAULT_OG_IMAGE,
     imageAlt: DEFAULT_OG_IMAGE_ALT,
-    h1: 'PS Simulator — PS Launcher Simulator',
+    h1: 'PS Launcher Simulator',
     robots: 'index, follow, max-image-preview:large',
     jsonLd: {
       '@context': 'https://schema.org',
@@ -273,6 +273,7 @@ export function buildHomeMeta() {
           '@type': 'Organization',
           '@id': `${SITE_ORIGIN}/#organization`,
           name: SITE_NAME,
+          alternateName: ['PS Simulator'],
           url: `${SITE_ORIGIN}/`,
           logo: `${SITE_ORIGIN}/favicon.png`,
         },
@@ -280,7 +281,7 @@ export function buildHomeMeta() {
           '@type': 'WebSite',
           '@id': `${SITE_ORIGIN}/#website`,
           name: SITE_NAME,
-          alternateName: ['PS Launcher Simulator', 'PS5 Launcher Simulator'],
+          alternateName: ['PS Simulator', 'PS5 Launcher Simulator'],
           url: `${SITE_ORIGIN}/`,
           publisher: { '@id': `${SITE_ORIGIN}/#organization` },
           potentialAction: {
@@ -377,13 +378,27 @@ export function buildGameMeta(game, slug) {
   const cover = game.fastArt?.cover || game.fastArt?.card || game.fastArt?.hero || '/media/ps5theme/ps5-preview.png';
   const hero = game.fastArt?.hero || cover;
   const image = absUrl(hero);
+  const fullTitle = `${game.name} — ${platformUpper} Simulator & Guide | PS Simulator`;
+  const midTitle = `${game.name} — ${platformUpper} Guide | PS Simulator`;
+  const shortTitle = `${game.name} (${platformUpper}) | PS Simulator`;
   const title =
-    game.name.length > 34
-      ? `${game.name} (${platformUpper}) | PS Simulator`
-      : `${game.name} — ${platformUpper} Simulator & Guide | PS Simulator`;
-  const description = clampDescription(
-    `Preview ${game.name} on ${platformUpper} in PS Simulator. Full controller & keyboard navigation, high-res artwork, related ${platformUpper} titles, and console streaming setup.`
-  );
+    fullTitle.length <= 60
+      ? fullTitle
+      : midTitle.length <= 60
+        ? midTitle
+        : shortTitle.length <= 60
+          ? shortTitle
+          : `${game.name} | PS Simulator`;
+
+  const longDesc = `Preview ${game.name} on ${platformUpper} in PS Launcher Simulator. Controller & keyboard navigation, high-res artwork, and Remote Play setup guide.`;
+  const compactDesc = `Preview ${game.name} on ${platformUpper} with controller navigation, HD artwork, and Remote Play setup in PS Launcher Simulator.`;
+  const shortDesc = `Preview ${game.name} on ${platformUpper} with controller support, HD artwork, and setup guide.`;
+  const description =
+    longDesc.length <= 160
+      ? longDesc
+      : compactDesc.length <= 160
+        ? compactDesc
+        : clampDescription(shortDesc, 160);
   const breadcrumbs = [
     { name: 'Home', url: `${SITE_ORIGIN}/` },
     { name: platformUpper, url: `${SITE_ORIGIN}${consolePath}` },
@@ -447,9 +462,9 @@ export function buildNotFoundMeta(badPath) {
   return {
     path: badPath || '/404',
     canonical,
-    title: 'Page Not Found | PS Simulator',
+    title: 'Page Not Found | PS Launcher Simulator',
     description:
-      'The requested game or console page could not be found. Browse the PS5, PS4, PS3, Xbox, and launcher theme hubs on PS Simulator.',
+      'The requested game or console page could not be found. Browse the PS5, PS4, PS3, Xbox, and launcher theme hubs on PS Launcher Simulator.',
     ogType: 'website',
     image: DEFAULT_OG_IMAGE,
     imageAlt: DEFAULT_OG_IMAGE_ALT,
@@ -515,7 +530,7 @@ export function renderMetaHead(meta) {
   const json = JSON.stringify(meta.jsonLd).replace(/</g, '\\u003c');
   return [
     `<title>${escapeHtml(meta.title)}</title>`,
-    `<link rel="canonical" href="${escapeHtml(meta.canonical)}">`,
+    ...(meta.isNotFound ? [] : [`<link rel="canonical" href="${escapeHtml(meta.canonical)}">`]),
     `<meta name="robots" content="${escapeHtml(meta.robots || 'index, follow, max-image-preview:large')}">`,
     `<meta name="description" content="${escapeHtml(meta.description)}">`,
     `<meta property="og:type" content="${escapeHtml(meta.ogType || 'website')}">`,
@@ -577,9 +592,13 @@ export function renderSsrContent(routeData, routeInfo) {
 
   if (routeInfo.kind === 'game') {
     const game = routeInfo.game;
-    const related = routeData.games
-      .filter(g => g.slug !== game.slug)
-      .slice(0, 6)
+    const total = routeData.games.length;
+    const idx = Math.max(0, routeData.games.findIndex(g => g.slug === game.slug));
+    const related = [];
+    for (let step = 1; step < total && related.length < 6; step += 1) {
+      related.push(routeData.games[(idx + step) % total]);
+    }
+    const relatedHtml = related
       .map(g => `<li><a href="/game/${escapeHtml(g.slug)}">${escapeHtml(g.name)}</a></li>`)
       .join('');
     const otherConsoles = routeData.consoles
@@ -591,7 +610,7 @@ export function renderSsrContent(routeData, routeInfo) {
       <p>${escapeHtml(game.meta.description)}</p>
       <img src="${escapeHtml(game.cover)}" alt="${escapeHtml(game.name)} cover art on ${escapeHtml(game.platformLabel)}" width="320" height="320">
       <h2>Related Games on ${escapeHtml(game.platformLabel)}</h2>
-      <ul>${related}</ul>
+      <ul>${relatedHtml}</ul>
       <h2>Other Consoles (PS4, PS3, Xbox, PS5)</h2>
       <ul>${otherConsoles}</ul>
     </article>`;

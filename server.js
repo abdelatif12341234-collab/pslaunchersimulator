@@ -91,7 +91,17 @@ function resolveRoute(pathname) {
   }
   const gameMatch = /^\/game\/([^/]+)$/.exec(pathname);
   if (gameMatch) {
-    const slug = decodeURIComponent(gameMatch[1]).toLowerCase();
+    let slug = gameMatch[1];
+    try {
+      slug = decodeURIComponent(slug).toLowerCase();
+    } catch {
+      return {
+        status: 404,
+        meta: buildNotFoundMeta(pathname),
+        info: { kind: 'notfound' },
+        bootTitleText: 'Page Not Found',
+      };
+    }
     const game = gameMap.get(slug);
     if (game) {
       return {
@@ -137,6 +147,15 @@ app.use((req, res, next) => {
   next();
 });
 
+// Canonicalize www.pslaunchersimulator.live to apex domain with 301 redirect.
+app.use((req, res, next) => {
+  const reqHost = String(req.headers.host || '').split(':')[0].toLowerCase();
+  if (reqHost === 'www.pslaunchersimulator.live') {
+    return res.redirect(301, `https://pslaunchersimulator.live${req.originalUrl}`);
+  }
+  next();
+});
+
 // Normalize trailing slashes on canonical SEO routes with 301 redirect.
 app.use((req, res, next) => {
   if (req.method !== 'GET' && req.method !== 'HEAD') return next();
@@ -153,7 +172,7 @@ app.use((req, res, next) => {
 
 // Dynamic SSR SEO injection for /, console hubs, and /game/:slug.
 app.use((req, res, next) => {
-  if (req.method !== 'GET') return next();
+  if (req.method !== 'GET' && req.method !== 'HEAD') return next();
   const resolved = resolveRoute(req.path);
   if (resolved) {
     return sendSeoPage(res, resolved.status, resolved.meta, resolved.info, resolved.bootTitleText);
